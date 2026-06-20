@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Maulik Panchal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">Maulik-Panchal</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience & Qualification</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="experience.html">Experience & Qualification</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="page">
+
+    <p class="section-label">Get in touch</p>
+    <h2>Contact Details</h2>
+    <div class="accent-line"></div>
+
+    <!-- Contact layout: photo on left, details on right -->
+    <div class="contact-layout">
+
+      <!-- LEFT SIDE — Photo -->
+      <div class="contact-photo-wrap">
+        <!-- ✏️ Change src to your actual photo filename -->
+        <img class="contact-photo" src="images\Maulik.jpeg" alt="Maulik Panchal" />
+        <p class="contact-photo-name">Maulik Panchal</p>
+        <p class="contact-photo-role">Junior Data Analyst</p>
+      </div>
+
+      <!-- RIGHT SIDE — Contact details -->
+      <div class="contact-details">
+
+        <!-- ✏️ Copy one contact-card block to add a new item -->
+        <div class="contact-card">
+          <span class="contact-icon">📱</span>
+          <div>
+            <p class="contact-label">Mobile / WhatsApp</p>
+            <a class="contact-value" href="https://wa.me/919773134301?text=Hi%20Maulik%2C%20I%20saw%20your%20portfolio!" target="_blank">+91 97731 34301</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <p class="contact-label">Email</p>
+            <!-- ✏️ Change email -->
+            <a class="contact-value" href="mailto:maulikpanchal003@gmail.com">maulikpanchal003@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">💼</span>
+          <div>
+            <p class="contact-label">LinkedIn</p>
+            <!-- ✏️ Change LinkedIn URL -->
+            <a class="contact-value" href="https://www.linkedin.com/in/maulik-panchal-01207b247?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BH9wBjTHjQrKsa4kHqPDI%2Bw%3D%3D" target="_blank">linkedin.com/in/maulik-panchal</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">🐙</span>
+          <div>
+            <p class="contact-label">GitHub</p>
+            <!-- ✏️ Change GitHub URL -->
+            <a class="contact-value" href="https://github.com/Mon5t3rM1k3" target="_blank">github-maulikpanchal</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">📍</span>
+          <div>
+            <p class="contact-label">Location</p>
+            <p class="contact-value">Ahmedabad, Gujarat, India</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-icon">🟢</span>
+          <div>
+            <p class="contact-label">Status</p>
+            <!-- ✏️ Change availability -->
+            <p class="contact-value">Open to work — Immediate joiner</p>
+          </div>
+        </div>
+
+        <!-- Download Resume button -->
+        <a class="btn-download" href="pdf\resume.pdf" download>
+          ⬇ Download Resume (PDF)
+        </a>
+
+      </div>
+      <!-- end contact-details -->
+
+    </div>
+    <!-- end contact-layout -->
+
+  </main>
+
+  <footer>
+    <p>© 2026 Maulik Panchal · Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Maulik Panchal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">Maulik-Panchal</span>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience & Qualification</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="experience.html">Experience & Qualification</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="page">
+
+    <p class="section-label">Work</p>
+    <h2>Projects</h2>
+    <div class="accent-line"></div>
+
+    <div class="projects-grid">
+
+      <!-- ✏️ Copy this block to add a new project -->
+      <div class="project-card">
+
+        <!-- To use a real image replace the div below with:
+             <img class="project-img" src="images/your-image.png" alt="Project Name"> -->
+        <img class="project-img" src="images/project1.png" alt="Project Name">
+
+        <div class="project-body">
+          <!-- ✏️ Project name -->
+          <h3>Sales Performance Dashboard</h3>
+
+          <!-- ✏️ Tools used -->
+          <div class="project-tags">
+            <span class="project-tag">Power BI</span>
+            <span class="project-tag">KPI Tracking</span>
+            <span class="project-tag">DAX</span>
+          </div>
+
+          <!-- ✏️ Short description -->
+          <p class="project-desc">
+            Interactive Power BI dashboard analyzing sales by region, product category,
+            and time — with slicers for dynamic filtering.
+          </p>
+
+          <!-- ✏️ Replace href with your actual GitHub repo link -->
+          <a class="btn-github" href="https://github.com/Mon5t3rM1k3/salse-dashbaord-2" target="_blank">
+            <svg class="icon-github" viewBox="0 0 24 24">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+      <!-- END PROJECT 1 -->
+
+      <div class="project-card">
+        <img class="project-img" src="images/project2.png" alt="Project Name">
+        <div class="project-body">
+          <h3>Bike Sales Dashboard</h3>
+          <div class="project-tags">
+            <span class="project-tag">Excel</span>
+            <span class="project-tag">Pivot Tables</span>
+            <span class="project-tag">Charts</span>
+          </div>
+          <p class="project-desc">
+            Excel dashboard uncovering bike sales trends by income, age group,
+            and commute pattern — built with pivot tables and conditional formatting.
+          </p>
+          <a class="btn-github" href="https://github.com/Mon5t3rM1k3/Excel-Sales-Dashboard/tree/main" target="_blank">
+            <svg class="icon-github" viewBox="0 0 24 24">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+    <!--<div class="project-card">
+        <div class="project-img-placeholder">🗄️</div>
+        <div class="project-body">
+          <h3>SQL Query Practice</h3>
+          <div class="project-tags">
+            <span class="project-tag">SQL</span>
+            <span class="project-tag">CS50</span>
+            <span class="project-tag">Data Analysis</span>
+          </div>
+          <p class="project-desc">
+            Solved 6+ SQL problem sets from CS50's Introduction to Databases — writing
+            queries with SELECT, WHERE, GROUP BY, and JOINs.
+          </p>
+          <a class="btn-github" href="https://github.com/code50/127437288/tree/de35092fbfbee7dc6376e35d3134792eb137cf59/sql" target="_blank">
+            <svg class="icon-github" viewBox="0 0 24 24">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>-->
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Maulik Panchal · Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

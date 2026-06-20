@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maulik Panchal — Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR — same on every page -->
+  <nav>
+    <span class="nav-logo">Maulik-Panchal</span>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="experience.html">Experience & Qualification</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMobile()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU — same on every page -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="experience.html">Experience & Qualification</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="page page-center">
+
+    <div class="home-hero">
+      <!-- ✏️ Change the badge text -->
+      <span class="home-badge">👋 Available for opportunities</span>
+
+      <!-- ✏️ Your name -->
+      <h1>Maulik Panchal</h1>
+
+      <!-- ✏️ Your role -->
+      <p class="home-role">Junior Data Analyst · Power BI · SQL · Excel · Python</p>
+
+      <!-- ✏️ Your summary -->
+      <p class="home-summary">
+        Detail-oriented Data Analyst with hands-on experience in data cleaning, analysis,
+        and visualization. I build dashboards that turn raw data into clear business insights
+        using Power BI, Excel, SQL, and Python.
+      </p>
+
+     <!-- Download Resume button -->
+      <a class="btn-download" href="pdf\resume.pdf" download>
+        ⬇ Download Resume (PDF)
+      </a>
+    </div>
+
+    <p class="skills-heading">Technical Skills</p>
+
+    <!-- ✏️ Add or remove a skill: copy one <span class="skill-pill"> -->
+    <div class="skills-grid">
+      <span class="skill-pill">Power BI</span>
+      <span class="skill-pill">SQL</span>
+      <span class="skill-pill">Excel</span>
+      <span class="skill-pill">Python</span>
+      <span class="skill-pill">Pandas</span>
+      <span class="skill-pill">NumPy</span>
+      <span class="skill-pill">Matplotlib</span>
+      <span class="skill-pill">Data Cleaning</span>
+      <span class="skill-pill">EDA</span>
+      <span class="skill-pill">KPI Tracking</span>
+      <span class="skill-pill">Dashboards</span>
+      <span class="skill-pill">Pivot Tables</span>
+      <span class="skill-pill">VLOOKUP / XLOOKUP</span>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Maulik Panchal · Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

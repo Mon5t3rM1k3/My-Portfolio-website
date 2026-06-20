@@ -1,0 +1,571 @@
+/* ============================================================
+   DESIGN TOKENS — change colours/fonts here in one place
+============================================================ */
+:root {
+  --bg:        #0F0F0F;
+  --surface:   #1A1A1A;
+  --border:    #2A2A2A;
+  --accent:    #00D9C0;
+  --text:      #E8E8E8;
+  --muted:     #888888;
+  --font-head: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --radius:    10px;
+  --max-w:     820px;
+}
+
+/* ============================================================
+   RESET & BASE
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ============================================================
+   NAVBAR
+============================================================ */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(15,15,15,0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.nav-logo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Hamburger button */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px; height: 2px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* Mobile menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  inset: 60px 0 0 0;
+  background: var(--bg);
+  z-index: 99;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+}
+
+.mobile-menu a {
+  font-size: 1.4rem;
+  font-family: var(--font-head);
+  color: var(--text);
+}
+
+.mobile-menu.open { display: flex; }
+
+/* ============================================================
+   PAGE WRAPPER
+============================================================ */
+.page {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+}
+
+/* ============================================================
+   SECTIONS
+============================================================ */
+section {
+  display: none;
+  padding-top: 40px;
+  animation: fadeIn 0.3s ease;
+}
+
+section.active { display: block; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; }
+
+h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 700; }
+h2 { font-size: 1.6rem; font-weight: 600; margin-bottom: 32px; }
+h3 { font-size: 1.1rem; font-weight: 600; }
+
+.accent-line {
+  width: 40px; height: 3px;
+  background: var(--accent);
+  border-radius: 2px;
+  margin: 16px 0 32px;
+}
+
+/* ============================================================
+   HOME PAGE
+============================================================ */
+.home-hero { padding: 20px 0 40px; }
+
+.home-badge {
+  display: inline-block;
+  background: rgba(0,217,192,0.1);
+  color: var(--accent);
+  border: 1px solid rgba(0,217,192,0.25);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 4px 14px;
+  margin-bottom: 20px;
+}
+
+.home-role {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  color: var(--muted);
+  margin: 10px 0 24px;
+}
+
+.home-summary {
+  color: #BEBEBE;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+.skills-heading {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  color: var(--text);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.skill-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ============================================================
+   EXPERIENCE PAGE
+============================================================ */
+.timeline { position: relative; padding-left: 28px; }
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px; top: 6px; bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -25px; top: 6px;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+}
+
+.job-title {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.job-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.job-meta .company { color: var(--accent); font-weight: 500; }
+
+.job-duties {
+  padding-left: 18px;
+  color: #BEBEBE;
+  font-size: 0.95rem;
+}
+
+.job-duties li { margin-bottom: 6px; }
+
+/* ============================================================
+   PROJECTS PAGE
+============================================================ */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.project-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.project-img-placeholder {
+  width: 100%;
+  height: 160px;
+  background: var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.project-body { padding: 18px; }
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.project-tag {
+  font-size: 0.75rem;
+  background: rgba(0,217,192,0.08);
+  color: var(--accent);
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+.project-desc {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.btn-github {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--border);
+  border-radius: 6px;
+  padding: 7px 14px;
+  transition: background 0.2s;
+}
+
+.btn-github:hover { background: #333; text-decoration: none; }
+
+.icon-github { width: 16px; height: 16px; fill: currentColor; }
+
+/* ============================================================
+   CONTACT PAGE
+============================================================ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+
+.contact-icon {
+  font-size: 1.3rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.contact-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.contact-value {
+  font-size: 0.95rem;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #0F0F0F;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 12px 28px;
+  border-radius: 8px;
+  transition: opacity 0.2s;
+}
+
+.btn-download:hover { opacity: 0.85; text-decoration: none; }
+
+/* ============================================================
+   FOOTER
+============================================================ */
+footer {
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  margin-top: 60px;
+}
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .page { padding-top: 72px; }
+}
+
+/* ============================================================
+   HOME PAGE — centered layout
+============================================================ */
+.page-center {
+  text-align: center;
+}
+
+.page-center .home-summary {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.page-center .skills-grid {
+  justify-content: center;
+}
+
+/* Experience Letter Button */
+.btn-exp-letter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--accent);
+  background: rgba(0, 217, 192, 0.08);
+  border: 1px solid rgba(0, 217, 192, 0.25);
+  border-radius: 6px;
+  padding: 7px 16px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-exp-letter:hover {
+  background: rgba(0, 217, 192, 0.15);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+/* Certificate Button */
+.btn-certificate {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #A78BFA;
+  background: rgba(167, 139, 250, 0.08);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 6px;
+  padding: 7px 16px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btn-certificate:hover {
+  background: rgba(167, 139, 250, 0.15);
+  border-color: #A78BFA;
+  text-decoration: none;
+}
+
+/* ============================================================
+   CONTACT PAGE — photo + details layout
+============================================================ */
+
+/* Outer wrapper: centers everything, then splits into two columns */
+.contact-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+/* LEFT — photo column */
+.contact-photo-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;         /* stops photo column from shrinking */
+  text-align: center;
+}
+
+/* The photo itself */
+.contact-photo {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;      /* crops photo nicely without stretching */
+  border-radius: 20px;    /* ✏️ increase for more curve, use 50% for circle */
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 24px rgba(0, 217, 192, 0.15);
+  display: block;
+}
+
+/* Name below photo */
+.contact-photo-name {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text);
+  margin-top: 14px;
+}
+
+/* Role below name */
+.contact-photo-role {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* RIGHT — contact details column */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;               /* takes up remaining space */
+}
+
+/* Override old grid — details are now a column, not a grid */
+.contact-details .contact-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ============================================================
+   RESPONSIVE — stack on mobile
+============================================================ */
+@media (max-width: 640px) {
+  .contact-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-details {
+    width: 100%;
+  }
+}
